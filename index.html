@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<!--
+Author: Ei Ei Aung Maw 
+Date: 12/18/2026
+File Name: index.html
+-->
+<html lang="en">
+    <!--Head section with external js and css file-->
+	<head>
+		<title>Mood Lifters</title>
+        <meta charset="utf-8">
+		<link rel="stylesheet" href="css/styles.css">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Abel&family=Francois+One&family=Jost:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="js/script.js" defer></script>
+    </head>
+
+	<body>
+        <!--Header content: Gym name, tagline, and nav bar-->
+        <header>
+            <a href="index.html"><img src="images/favicon.png" alt="The Mood Lifters Logo"></a>
+            <div id="logo">
+                <h1>The Mood Lifters</h1>
+                <p>Lifting Moods and Weights since 2022</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">About Us</a></li>
+                    <li><a href="register.html">Join Us</a></li>
+                    <li><a href="creativity.html">Classes</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!--Hero Image-->
+        <figure id="hero">
+            <img src="images/hero_2.jpg" alt="Woman flexing her back muscles">
+            <figcaption class="pic-text">One Rep at a Time</figcaption>
+        </figure>
+
+        <!--Main Content-->
+        <main>
+            <h2>About Us</h2>
+            <div class="story-grid">
+                <section id="story">
+                    <h3>Our Story</h3>
+                    <p>The Mood Lifters opened in 2022, when many of us had spent far too long at home. The days blurred together, our living rooms had become our offices, and we missed being around other people. We wanted a reason to get out of the house and a place that made us feel good once we got there.</p>
+                    <p>So we built one. Members came in to move their bodies and left with lighter moods, new friends, and something to look forward to the next day. That's still what we care about most. </p>
+                </section>
+
+                <section id="mission">
+                    <h3>Our Mission</h3>
+                    <p>Our mission is to lift spirits as well as weights. We give our members a welcoming place to move, connect, and recharge, with the equipment and support they need to feel stronger in body and mind.</p>
+                </section>
+            </div>
+
+            <div class="gym-grid">
+                <section id="amenities">
+                   <h3>Amenities</h3>
+                   <ul>
+                    <li>Free Wifi</li>
+                    <li>Locker Rooms</li>
+                    <li>Showers</li>
+                    <li>Extended Operation Hours</li>
+                   </ul>
+                </section>
+
+                <section id="programs">
+                    <h3>Training Programs</h3>
+                    <ul>
+                        <li>Strength Training</li>
+                        <li>Weight Loss</li>
+                        <li>Powerlifting</li>
+                    </ul>
+                </section>
+            </div>
+            
+            <!--Hours Table-->
+            <section id="hours">
+				<h3>Hours of Operation</h3> 
+				<table> <!--Hours Table-->
+					<thead>
+						<tr>
+							<th>Day</th>
+							<th>Hours</th>
+						</tr>
+					</thead>
+
+					<tbody>
+						<tr>
+							<td>Monday</td>
+                            <td>5:00 AM - 12:00 AM</td>
+						</tr>
+
+						<tr>
+							<td>Tuesday</td>
+							<td>5:00 AM - 12:00 AM</td>
+						</tr>
+
+						<tr>
+							<td>Wednesday</td>
+							<td>5:00 AM - 12:00 AM</td>
+						</tr>
+
+						<tr>
+							<td>Thursday</td>
+							<td>5:00 AM - 12:00 AM</td>
+						</tr>
+
+						<tr>
+							<td>Friday</td>
+							<td>5:00 AM - 12:00 AM</td>
+						</tr>
+
+						<tr>
+							<td>Saturday</td>
+							<td>5:00 AM - 12:00 AM</td>
+						</tr>
+
+						<tr>
+							<td>Sunday</td>
+							<td>5:00 AM - 12:00 AM</td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+            
+            <section id="gym_staff">
+				<h3>Meet our Team</h3>
+				<ol>
+					<li>
+						<figure>
+						<img src="images/gym_staff_1.jpg" alt="gym_staff_1">
+						<figcaption class="pic-text">Trainer</figcaption></figure>
+					</li>
+
+					<li>
+						<figure>
+						<img src="images/gym_staff_2.jpg" alt="gym staff_2">
+						<figcaption class="pic-text">Staff</figcaption></figure>
+					</li>
+					<li>
+						<figure>
+						<img src="images/gym_staff_3.jpg" alt="gym_staff_3">
+						<figcaption class="pic-text">Trainer</figcaption></figure>
+					</li>
+				</ol>
+			</section>
+
+            <!--Fitness terms with direct link to TDEE calculator on classes page-->
+            <section>
+                <h3>Fitness Terminology</h3>
+                <dl>
+                    <dt>Active Recovery</dt>
+                    <dd>Engaging in low-intensity exercises after a strenuous workout or during rest days.</dd>
+                    <dt>AMRAP</dt>
+                    <dd>As Many Reps As Possible</dd>
+                    <dt><a href="creativity.html#tdee">TDEE</a></dt>
+                    <dd>Total Daily Energy Expenditure (TDEE) is an estimation of how many calories you burn per day when exercise is taken into account.</dd>
+                </dl>
+            </section>
+
+                <!--Member review-->
+            <aside id="review">
+				<blockquote>
+					<p>Joined three months ago and already seeing real results. The trainers are genuinely invested in your progress.</p>
+				</blockquote>
+				<p>&mdash; Member Testimony</p>
+			</aside>
+
+            <!--Location-->
+            <section id="visit_us">
+                <h3>Visit Us!</h3>
+                <address>
+                    <strong>332-398 E 76th St <br> New York, NY <br>10021</strong><br>
+                    <a href="tel:+12127342468">(212) 734-2468</a><br>
+                    <a href="mailto:info@themoodlifters.nyc">info@themoodlifters.nyc</a><br>
+
+                    <a href="#" class="fa fa-facebook"></a>
+                    <a href="#" class="fa fa-instagram"></a>
+                    <a href="#" class="fa fa-whatsapp"></a>
+                </address>
+
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.602669471131!2d-73.957565624248!3d40.7707629713849!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258c09e2eddbf%3A0x4d58efc9f95ba4c4!2s332-398%20E%2076th%20St%2C%20New%20York%2C%20NY%2010021!5e0!3m2!1sen!2sus!4v1797530942499!5m2!1sen!2sus" class="map" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+        </main>
+        
+        <footer>
+            <!--Image credits-->
+            <section id="credits">
+                <h4>Image Credits</h4>
+                <ul>
+                    <li><a href="https://www.flaticon.com/free-icons/ml" target="_blank">Logo credit</a></li>
+                    <li><a href="https://unsplash.com/photos/two-women-stand-together-confidently-in-a-gym-Umao82hW4j0" target="_blank">Gym Staff credit</a> </li>
+                    <li><a href="https://unsplash.com/photos/man-in-black-crew-neck-t-shirt-L2Nw-onZOX4?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" target="_blank">Gym trainer credit</a></li>
+                    <li><a href="https://unsplash.com/photos/a-woman-smiles-while-sitting-at-the-gym-s_BoAabXVmA?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" target="_blank" >Gym Trainer_2 credit</a></li>
+                </ul>
+            </section>
+
+            <p>&copy; Copyright 2026. All Rights Reserved.</p>
+            <p><a href="mailto:info@themoodlifters.nyc">info@themoodlifters.nyc</a></p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<!--
+Author: Ei Ei Aung Maw 
+Date: 12/18/2026
+File Name: register.html
+-->
+<html lang="en">
+	<head>
+		<title>Mood Lifters</title>
+        <meta charset="utf-8">
+		<link rel="stylesheet" href="css/styles.css">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Abel&family=Francois+One&family=Jost:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="js/script.js" defer></script>
+    </head>
+    
+    <body>
+        <header>
+            <a href="index.html"><img src="images/favicon.png" alt="The Mood Lifters Logo"></a>
+            <div id="logo">
+                <h1>The Mood Lifters</h1>
+                <p>Lifting Moods and Wights since 2022</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">About Us</a></li>
+                    <li><a href="register.html" class="active">Join Us</a></li>
+                    <li><a href="creativity.html">Classes</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Apply for a membership today!</h2>
+                <form class="membership_form" id="membership_form" name="MembershipForm">
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        <div class="form-grid">
+                            <div><label for="full_name">Full Name: </label>
+                            <input type="text" name="full_name" id="full_name" size="25" required></div>
+
+                            <div><label for="email">Email: </label>
+                            <input type="email" name="email" id="email" required></div>
+
+                            <div><label for="phone">Phone: </label>
+						    <input type="tel" name="phone" id="phone" required></div>
+
+                            <div><label for="bday">Birthday: </label>
+						    <input type="date" name="bday" id="bday" required></div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Membership Details</legend>
+                        <div class="form-stack">
+                            <div><p class="mem_type_label">Choose a membership</p>
+                        
+                        <input type="radio" name="mem_type" id="basic" value="basic">
+                        <label for="basic" class="inline">Basic</label>
+
+                        <input type="radio" name="mem_type" id="premium" value="premium">
+                        <label for="premium" class="inline">Premium</label>
+
+                        <input type="radio" name="mem_type" id="elite" value="elite">
+                        <label for="elite" class="inline">Elite</label></div>
+
+                        
+                        <div><label for="goals">Fitness Goals: </label>
+						<textarea name="goals" id="goals" rows="5" cols="35"></textarea></div>
+
+                        <div><label for="program">Program of Interest</label>
+                        <select name="program" id="program">
+                            <option value="strength-training">Strength Training</option>
+                            <option value="weight-loss">Weight Loss</option>
+                            <option value="flexibility">Flexibility</option>
+                            <option value="yoga">Yoga</option>
+                            <option value="pilates">Pilates</option>
+                        </select></div>
+                       
+                        <div><input type="checkbox" name="tc" id="tc" required>
+						<label for="tc" class="inline">I've read the gym policies and I understand the terms and conditions.</label></div>
+                    </div>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Emergency Contact</legend>
+                        <div class="form-grid">
+
+                        <div class="full-row"><label for="emer_name">Emergency Contact Name: </label>
+                        <input type="text" name="emer_name" id="emer_name" size="25" required></div>
+
+                        <div><label for="emer_phone">Phone: </label>
+						<input type="tel" name="emer_phone" id="emer_phone" required></div>
+
+                        <div><label for="relationship">Relationship: </label>
+                        <select name="relationship" id="relationship">
+                            <option value="parent">Parent</option>
+                            <option value="guardian">Guardian</option>
+                            <option value="partner">Partner</option>
+                            <option value="sibling">Sibling</option>
+                            <option value="friend">Friend</option>
+                        </select></div>
+                        </div>
+                    </fieldset>
+
+                    <input type="submit" id="submit" value="Join Now" class="btn">
+                </form>
+            </section>
+
+            <section>
+                <h2>Membership Plans</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Elite Tier - 299</th>
+                            <th>Premium Tier - 99</th>
+                            <th>Basic Tier - 49</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Highend Equipment</th>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Free Weights</th>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Yoga & Pilates</th>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Pools and Sauna</th>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Towel Service</th>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Refreshments</th>
+                            <td>&check;</td>
+                            <td>&check;</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Personal Trainer</th>
+                            <td>&check;</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Massage and Physical Therapy</th>
+                            <td>&check;</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="4">Cancellations Policy: You may cancel the membership in person, 
+                                via mail, via email, or by phone. Cancellations require three (3) days' notice.
+                        </tr>
+                    </tbody>
+                </table>
+                <img src="images/gym_interior.jpg" alt="gym_interior" id="gym_interior">
+            </section>
+
+        </main>
+        
+        <footer>
+            <section id="credits">
+                <h3>Image Credits</h3>
+                <ul>
+                    <li><a href="https://www.flaticon.com/free-icons/ml" target="_blank">Logo credit</a></li>
+                    <li><a href="https://unsplash.com/photos/a-row-of-exercise-machines-in-a-gym-Hb_EpXSTL4I" target="_blank">Interior credit</a></li>
+                </ul>
+            </section>
+            <p>&copy; Copyright 2026. All Rights Reserved.</p>
+            <p><a href="mailto:info@themoodlifters.nyc">info@themoodlifters.nyc</a></p>
+        </footer>
+    </body>
+</html>

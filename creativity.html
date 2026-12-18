@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!--
+Author: Ei Ei Aung Maw 
+Date: 12/18/2026
+File Name: creativity.html
+-->
+<html lang="en">
+	<head>
+		<title>Mood Lifters</title>
+        <meta charset="utf-8">
+		<link rel="stylesheet" href="css/styles.css">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Abel&family=Francois+One&family=Jost:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="js/script.js" defer></script>
+    </head>
+    
+    <body>
+        <header>
+            <a href="index.html"><img src="images/favicon.png" alt="The Mood Lifters Logo"></a>
+            <div id="logo">
+                <h1>The Mood Lifters</h1>
+                <p>Lifting Moods and Weights since 2022</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">About Us</a></li>
+                    <li><a href="register.html">Join Us</a></li>
+                    <li><a href="creativity.html" class="active">Classes</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Classes Schedule</h2>
+
+            <div id="calendar"></div>
+
+            <section id="gym_gallery">
+                <h2>Gym Gallery</h2>
+                <div class="gallery_grid">
+                    <img src="images/gym_zumba_class.jpg" alt="Gym Zumba Class">
+                    <img src="images/gym_free_weights.jpg" alt="Gym Free Weights">
+                    <img src="images/gym_trainer(1).jpg" alt="Gym trainer training a person">
+                    <img src="images/gym_sauna.jpg" alt="Gym Sauna">
+                    <img src="images/gym_yoga_class.jpg" alt="Gym Yoga Class">
+                    <img src="images/gym_indoor_pool.jpg" alt="Gym Indoor pool">
+                </div>
+            </section>
+
+            <section id="tdee">
+                <h2>TDEE Calculator</h2>
+                <form id="tdee_form">
+                    <fieldset>
+                        <div class="form-stack">
+
+                            <p class="sex_label">Biological Sex</p>
+                            <input type="radio" name="sex" id="female" value="female" required>
+                            <label for="female" class="inline">Female</label>
+
+                            <input type="radio" name="sex" id="male" value="male">
+                            <label for="male" class="inline">Male</label>
+                        </div>
+
+                        <label for="age">Age</label>
+                        <input type="number" name="age" id="age" min="18" max="96" required>
+                        
+                        <label for="height">Height (inches)</label>
+                        <input type="number" name="height" id="height" required>
+                        
+                        <label for="weight">Weight (lbs)</label>
+                        <input type="number" name="weight" id="weight" required>
+
+                        <label for="activity_lvl">Activity Level</label>
+                        <select name="activity_lvl" id="activity_lvl">
+                            <option value="1.2">Sedentary - Little or no exercise</option>
+                            <option value="1.375">Lightly Active - exercise 1-3 days a week</option>
+                            <option value="1.55">Moderately Active - exercise 3-5 days a week</option>
+                            <option value="1.725">Very Active - exercise 6-7 days a week</option>
+                            <option value="1.9">Extremely Active - Very hard excercise & physical job</option>
+                        </select>
+                    </fieldset>
+                    <button type="submit" class="btn" id="calc_btn">Calculate</button>                   
+                </form>
+
+                <div id="tdee_result">
+                    <p>Enter your info to see your results.</p>
+                </div>
+            </section>
+            
+        </main>
+        
+        <footer>
+            <section id="credits">
+            <h3>Image Credits</h3>
+                <ul>
+                    <li><a href="https://www.flaticon.com/free-icons/ml" target="_blank">Logo credit</a></li>
+                    <li><a href="https://unsplash.com/photos/gym-with-weightlifting-equipment-fqMu99l8sqo?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" target="_blank">Interior_1 credit</a></li>
+                    <li><a href="https://unsplash.com/photos/group-of-people-in-gym-while-exercising-3RnkZpDqsEI?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" target="_blank">Interior_2 credit</a></li>
+                    <li><a href="https://unsplash.com/photos/modern-sauna-with-wooden-benches-and-stone-heater-sxoi8cR8BLU?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" target="_blank">Interior_3 credit</a></li>
+                    <li><a href="https://unsplash.com/photos/woman-kneeling-beside-man-R0y_bEUjiOM?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" target="_blank">Interior_4 credit</a></li>
+                    <li><a href="https://unsplash.com/photos/woman-standing-surrounded-by-exercise-equipment-CQfNt66ttZM?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" target="_blank">Interior_5 credit</a></li>
+                    <li><a href="https://unsplash.com/photos/modern-indoor-swimming-pool-with-lanes-and-natural-light-7D9d-2hnOho?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" target="_blank">Interior_6 credit</a></li>
+                </ul>
+            </section>
+
+            <p>&copy; Copyright 2026. All Rights Reserved.</p>
+            <p><a href="mailto:info@themoodlifters.nyc">info@themoodlifters.nyc</a></p>
+        </footer>
+    </body>
+</html>
